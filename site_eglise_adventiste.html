@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bienvenue dans notre communauté de l'Église Adventiste du Septième Jour. Découvrez nos cultes, activités, prédications et actualités.">
+<title>Église Adventiste du Septième Jour | Une foi, une espérance</title>
+<style>
+:root{--navy:#102b46;--blue:#1e5b83;--gold:#d7a84b;--cream:#f7f5ef;--ink:#263442;--muted:#657482;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #071a2a35}
+.top{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;color:white;text-decoration:none;font-weight:700;line-height:1.2}
+.brand-mark{width:43px;height:43px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:22px}
+.brand small{display:block;font-weight:400;color:#dce6ee;font-size:11px;letter-spacing:1.3px;margin-top:4px}
+nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+nav a{color:#eef4f8;text-decoration:none;padding:10px 12px;border-radius:5px;font-size:13px;font-weight:700;transition:.2s}
+nav a:hover,nav a.active{background:var(--gold);color:#142b40}
+.menu{display:none;background:none;color:white;border:1px solid #ffffff70;padding:8px 11px;border-radius:5px;font-size:20px}
+.hero{min-height:510px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(9,31,51,.88),rgba(9,31,51,.35)),url('https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.hero-inner{max-width:1180px;width:100%;margin:auto;padding:75px 22px}
+.eyebrow{color:#f1ca78;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}
+h1{font-size:clamp(38px,6vw,65px);line-height:1.08;max-width:720px;margin:16px 0}
+.hero p{font-size:18px;max-width:600px;color:#e6edf2}
+.btn{display:inline-block;background:var(--gold);color:#172d40;text-decoration:none;padding:13px 22px;border-radius:4px;font-weight:700;margin:12px 8px 0 0;border:0;cursor:pointer}
+.btn.outline{background:transparent;border:1px solid #fff;color:white}
+section{scroll-margin-top:88px;padding:76px 22px}
+.wrap{max-width:1120px;margin:auto}
+.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+.section-head .eyebrow{color:var(--blue)}
+h2{font-size:clamp(28px,4vw,39px);color:var(--navy);line-height:1.2;margin:9px 0 13px}
+.section-head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;border:1px solid #e7ebee;border-radius:9px;overflow:hidden;box-shadow:0 8px 25px #102b460d}
+.card-content{padding:23px}
+.card h3{margin:4px 0 9px;color:var(--navy)}
+.card p{margin:0;color:var(--muted)}
+.icon{font-size:27px;color:var(--gold)}
+.soft{background:var(--cream)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.photo{min-height:330px;border-radius:10px;background:url('https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=1000&q=85') center/cover}
+.quote{border-left:4px solid var(--gold);padding:15px 20px;background:#fff;font-size:19px;color:var(--navy);font-style:italic}
+.schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.schedule article{padding:24px;background:#fff;border-radius:8px;border-top:4px solid var(--gold);box-shadow:0 5px 20px #102b460d}
+.schedule strong{color:var(--navy);display:block;font-size:18px}
+.tag{display:inline-block;color:var(--blue);font-weight:700;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.sermon{background:var(--navy);color:white;border-radius:9px;padding:30px}
+.sermon h3{font-size:24px;margin:8px 0;color:white}
+.sermon p{color:#d9e3eb}
+.news-date{color:#a87521;font-weight:700;font-size:12px;text-transform:uppercase}
+form{display:grid;gap:13px}input,textarea{width:100%;padding:13px;border:1px solid #d6dfe5;border-radius:5px;font:inherit}textarea{min-height:130px;resize:vertical}
+.contact-info{background:var(--navy);color:white;border-radius:9px;padding:28px}.contact-info h3{color:white}.contact-info p{color:#d9e3eb}
+footer{background:#0a2034;color:#d5e0e8;padding:35px 22px;text-align:center}footer strong{color:white}
+footer a{color:#f1ca78}
+.notice{font-size:12px;color:var(--muted);margin-top:12px}
+@media(max-width:850px){.top{flex-wrap:wrap}.menu{display:block}nav{display:none;width:100%;flex-direction:column;align-items:stretch}nav.open{display:flex}nav a{padding:12px}.grid{grid-template-columns:1fr 1fr}.schedule{grid-template-columns:1fr}.hero{min-height:470px}}
+@media(max-width:600px){.grid,.split{grid-template-columns:1fr}.hero-inner{padding:58px 22px}.hero p{font-size:16px}section{padding:58px 18px}.photo{min-height:240px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <a class="brand" href="#accueil"><span class="brand-mark">✝</span><span>ÉGLISE ADVENTISTE<small>DU SEPTIÈME JOUR</small></span></a>
+  <button class="menu" aria-label="Ouvrir le menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav aria-label="Navigation principale">
+   <a class="active" href="#accueil">Accueil</a>
+   <a href="#eglise">Notre Église</a>
+   <a href="#cultes">Cultes</a>
+   <a href="#predications">Prédications</a>
+   <a href="#activites">Activités</a>
+   <a href="#actualites">Actualités</a>
+   <a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="accueil">
+ <div class="hero-inner">
+  <div class="eyebrow">Une communauté • Une foi • Une espérance</div>
+  <h1>Grandir dans la foi, servir avec amour.</h1>
+  <p>Bienvenue dans notre communauté adventiste. Ensemble, découvrons la Parole de Dieu, partageons l'espérance en Jésus-Christ et prenons soin les uns des autres.</p>
+  <a class="btn" href="#cultes">Nous rejoindre</a>
+  <a class="btn outline" href="#eglise">Découvrir notre église</a>
+ </div>
+</section>
+
+<section id="eglise">
+ <div class="wrap split">
+  <div>
+   <div class="eyebrow">Qui sommes-nous ?</div>
+   <h2>Une famille unie par l'espérance</h2>
+   <p>Nous sommes une communauté chrétienne qui cherche à suivre Jésus-Christ, à vivre selon les enseignements de la Bible et à partager son amour avec chacun.</p>
+   <p>En tant qu'Église Adventiste du Septième Jour, nous accordons une place particulière à l'Écriture, à la prière, au service et au sabbat, jour de repos et de communion avec Dieu.</p>
+   <div class="quote">« Ta parole est une lampe à mes pieds, et une lumière sur mon sentier. » — Psaume 119:105</div>
+  </div>
+  <div class="photo" role="img" aria-label="Intérieur lumineux d'une église"></div>
+ </div>
+</section>
+
+<section class="soft" id="cultes">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Venez célébrer avec nous</div><h2>Nos cultes et rencontres</h2><p>Vous êtes les bienvenus. Retrouvez ici les horaires habituels de notre communauté.</p></div>
+  <div class="schedule">
+   <article><span class="icon">☀</span><strong>École du sabbat</strong><p>Samedi · 09h00 – 10h00</p><p class="muted">Étude biblique et échanges en groupes.</p></article>
+   <article><span class="icon">♫</span><strong>Culte d'adoration</strong><p>Samedi · 10h00 – 12h00</p><p class="muted">Louange, prière et méditation de la Parole.</p></article>
+   <article><span class="icon">🙏</span><strong>Réunion de prière</strong><p>Mercredi · 17h00 – 18h00</p><p class="muted">Un temps de communion et d'intercession.</p></article>
+  </div>
+  <p class="notice">Les horaires sont des exemples : veuillez les adapter aux informations officielles de votre assemblée.</p>
+ </div>
+</section>
+
+<section id="predications">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Nourrir sa foi</div><h2>Prédications & méditations</h2><p>Des messages bibliques pour encourager votre marche quotidienne avec Dieu.</p></div>
+  <div class="grid">
+   <article class="sermon"><span class="tag">Foi & confiance</span><h3>Marcher par la foi</h3><p>Apprendre à faire confiance à Dieu, même lorsque le chemin semble incertain.</p><a class="btn" href="#contact">Demander le message</a></article>
+   <article class="sermon"><span class="tag">Vie chrétienne</span><h3>La puissance de la prière</h3><p>Redécouvrir la prière comme un dialogue vivant avec notre Créateur.</p><a class="btn" href="#contact">Demander le message</a></article>
+   <article class="sermon"><span class="tag">Espérance</span><h3>Une espérance qui demeure</h3><p>Vivre chaque jour avec la promesse et l'espérance du retour de Jésus.</p><a class="btn" href="#contact">Demander le message</a></article>
+  </div>
+  <p class="notice">Ajoutez ici les liens vers vos vidéos YouTube, audios ou textes de prédications.</p>
+ </div>
+</section>
+
+<section class="soft" id="activites">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Ensemble, dans la foi et dans l'action</div><h2>Nos activités</h2><p>Chacun peut trouver sa place et mettre ses talents au service des autres.</p></div>
+  <div class="grid">
+   <article class="card"><div class="card-content"><div class="icon">♡</div><h3>Action sociale</h3><p>Visites, solidarité, soutien aux personnes vulnérables et initiatives communautaires.</p></div></article>
+   <article class="card"><div class="card-content"><div class="icon">♪</div><h3>Chorale & louange</h3><p>Répétitions, musique et moments de louange pour célébrer Dieu ensemble.</p></div></article>
+   <article class="card"><div class="card-content"><div class="icon">✦</div><h3>Jeunesse & enfants</h3><p>Activités éducatives, rencontres et accompagnement spirituel des jeunes.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="actualites">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">La vie de notre communauté</div><h2>Actualités & événements</h2><p>Les rendez-vous et nouvelles à partager avec toute l'Église.</p></div>
+  <div class="grid">
+   <article class="card"><div class="card-content"><span class="news-date">À annoncer</span><h3>Semaine de prière</h3><p>Un temps spécial pour approfondir notre relation avec Dieu et prier ensemble.</p></div></article>
+   <article class="card"><div class="card-content"><span class="news-date">À annoncer</span><h3>Journée de solidarité</h3><p>Mobilisons-nous pour apporter aide, écoute et réconfort autour de nous.</p></div></article>
+   <article class="card"><div class="card-content"><span class="news-date">À annoncer</span><h3>Rencontre de la jeunesse</h3><p>Un moment de partage, de témoignages et d'encouragement pour les jeunes.</p></div></article>
+  </div>
+  <p class="notice">Remplacez ces exemples par les dates, annonces et photos de votre église.</p>
+ </div>
+</section>
+
+<section class="soft" id="contact">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Nous sommes à votre écoute</div><h2>Contactez-nous</h2><p>Une question, une demande de prière ou l'envie de nous rendre visite ? Écrivez-nous.</p></div>
+  <div class="split">
+   <div class="contact-info"><h3>Retrouvons-nous</h3><p><strong>Adresse :</strong><br>À compléter — nom du quartier, ville, pays</p><p><strong>Téléphone :</strong><br>+243 XXX XXX XXX</p><p><strong>Email :</strong><br>contact@votreeglise.org</p><p><strong>Réseaux sociaux :</strong><br>Ajoutez ici vos pages officielles.</p></div>
+   <form onsubmit="event.preventDefault(); alert('Merci pour votre message ! Pour recevoir réellement les messages, reliez ce formulaire à votre adresse e-mail ou à un service de formulaire.');">
+    <input aria-label="Votre nom" placeholder="Votre nom" required>
+    <input type="email" aria-label="Votre adresse e-mail" placeholder="Votre adresse e-mail" required>
+    <textarea aria-label="Votre message" placeholder="Votre message..." required></textarea>
+    <button class="btn" type="submit">Envoyer le message</button>
+    <p class="notice">Formulaire de démonstration : il doit être connecté à un service d'envoi pour transmettre les messages.</p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+<footer><p><strong>Église Adventiste du Septième Jour</strong></p><p>Une foi vivante · Une espérance éternelle · Un service avec amour</p><p>© <span id="year"></span> — Tous droits réservés.</p></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const links=[...document.querySelectorAll('nav a')];
+const sections=links.map(a=>document.querySelector(a.getAttribute('href')));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}}),{rootMargin:'-35% 0px -55% 0px'});
+sections.forEach(s=>s&&observer.observe(s));
+links.forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
+</body>
+</html>
