@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site de présentation de l'Institut Maranatha.">
+  <title>Institut Maranatha | Accueil</title>
+  <style>
+    :root {
+      --navy: #12304a;
+      --blue: #176b9a;
+      --gold: #e6ad3c;
+      --light: #f3f7fa;
+      --ink: #203040;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); line-height: 1.6; }
+    header { background: var(--navy); color: white; }
+    .topbar { max-width: 1100px; margin: auto; padding: 15px 22px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; }
+    .logo { width: 48px; height: 48px; border: 2px solid var(--gold); border-radius: 50%; display: grid; place-items: center; color: var(--gold); font-weight: 800; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: white; text-decoration: none; font-size: .95rem; }
+    nav a:hover { color: var(--gold); }
+    .hero { background: linear-gradient(115deg, rgba(18,48,74,.96), rgba(23,107,154,.86)); color: white; padding: 82px 22px; }
+    .hero-inner { max-width: 1100px; margin: auto; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-weight: 700; font-size: .82rem; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.12; margin: 12px 0 18px; max-width: 760px; }
+    .hero p { max-width: 680px; font-size: 1.12rem; }
+    .btn { display: inline-block; margin-top: 18px; padding: 12px 20px; border-radius: 5px; background: var(--gold); color: #172b3b; text-decoration: none; font-weight: 700; }
+    main section { padding: 62px 22px; }
+    .container { max-width: 1100px; margin: auto; }
+    h2 { color: var(--navy); font-size: 2rem; margin: 0 0 12px; }
+    .intro { max-width: 760px; color: #526474; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 28px; }
+    .card { background: white; border: 1px solid #e2eaf0; border-radius: 10px; padding: 22px; box-shadow: 0 5px 18px rgba(18,48,74,.06); }
+    .card h3 { color: var(--blue); margin: 0 0 8px; }
+    .soft { background: var(--light); }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; margin-top: 25px; }
+    .feature { padding: 20px; border-left: 4px solid var(--gold); background: white; border-radius: 4px; }
+    .feature h3 { margin: 0 0 7px; color: var(--navy); }
+    .notice { background: #fff8e8; border: 1px solid #f1d99e; padding: 17px 20px; border-radius: 8px; margin-top: 25px; }
+    footer { background: #0b2235; color: #dce6ed; padding: 28px 22px; text-align: center; }
+    footer p { margin: 5px; }
+    @media (max-width: 700px) {
+      .topbar { align-items: flex-start; flex-direction: column; }
+      nav { gap: 12px; }
+      .hero { padding: 60px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-label="Logo provisoire">IM</div>
+        <div>INSTITUT MARANATHA<br><small>Apprendre • Grandir • Réussir</small></div>
+      </div>
+      <nav aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#options">Options</a>
+        <a href="#vie-scolaire">Vie scolaire</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="accueil">
+    <div class="hero-inner">
+      <div class="eyebrow">Bienvenue à l'Institut Maranatha</div>
+      <h1>Former aujourd'hui les compétences de demain.</h1>
+      <p>Un cadre d'apprentissage qui encourage les connaissances, la discipline, la créativité et la préparation à la vie professionnelle.</p>
+      <a class="btn" href="#options">Découvrir nos options</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="apropos">
+      <div class="container">
+        <h2>À propos de notre établissement</h2>
+        <p class="intro">L'Institut Maranatha est un établissement d'enseignement secondaire. Ce site présente ses filières de formation, ses activités et les informations utiles à la communauté scolaire.</p>
+        <div class="notice"><strong>Notre engagement :</strong> accompagner les élèves dans leur parcours scolaire et développer chez eux le sens des responsabilités, l'esprit d'initiative et les compétences pratiques.</div>
+      </div>
+    </section>
+
+    <section class="soft" id="options">
+      <div class="container">
+        <h2>Nos options d'études</h2>
+        <p class="intro">L'établissement propose les options suivantes :</p>
+        <div class="cards">
+          <article class="card"><h3>Pédagogie générale</h3><p>Formation générale et préparation aux métiers de l'enseignement.</p></article>
+          <article class="card"><h3>Scientifique</h3><p>Approfondissement des sciences, des mathématiques et du raisonnement.</p></article>
+          <article class="card"><h3>Sociale</h3><p>Formation orientée vers la compréhension des réalités sociales et humaines.</p></article>
+          <article class="card"><h3>Commerciale et Gestion</h3><p>Initiation au commerce, à la comptabilité et à la gestion des organisations.</p></article>
+          <article class="card"><h3>Mécanique générale</h3><p>Acquisition de connaissances techniques en mécanique et maintenance.</p></article>
+          <article class="card"><h3>Mécanique automobile</h3><p>Découverte et apprentissage des systèmes et de l'entretien automobile.</p></article>
+          <article class="card"><h3>Construction</h3><p>Notions techniques liées au bâtiment, aux matériaux et aux travaux de construction.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vie-scolaire">
+      <div class="container">
+        <h2>La vie à l'Institut</h2>
+        <p class="intro">L'apprentissage associe les cours théoriques et les activités pratiques afin de développer les aptitudes des élèves.</p>
+        <div class="features">
+          <div class="feature"><h3>Informatique</h3><p>Initiation aux outils numériques, aux logiciels et aux usages responsables de l'informatique.</p></div>
+          <div class="feature"><h3>Sciences</h3><p>Activités d'observation et travaux pratiques pour renforcer la démarche scientifique.</p></div>
+          <div class="feature"><h3>Ateliers techniques</h3><p>Activités pratiques permettant de relier les connaissances aux réalités professionnelles.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="contact">
+      <div class="container">
+        <h2>Informations et contact</h2>
+        <p class="intro">Pour les inscriptions, les horaires, les frais scolaires et toute autre information officielle, veuillez vous adresser à l'administration de l'Institut Maranatha.</p>
+        <div class="card">
+          <p><strong>Établissement :</strong> Institut Maranatha</p>
+          <p><strong>Adresse :</strong> À compléter par l'administration</p>
+          <p><strong>Téléphone :</strong> À compléter</p>
+          <p><strong>Adresse e-mail :</strong> À compléter</p>
+        </div>
+        <p><small>Les coordonnées ci-dessus sont des champs à compléter avant la publication du site.</small></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Institut Maranatha</strong></p>
+    <p>Site de présentation de l'établissement</p>
+    <p>&copy; <span id="year"></span> Institut Maranatha — Tous droits réservés.</p>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
